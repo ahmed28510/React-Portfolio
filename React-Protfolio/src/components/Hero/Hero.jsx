@@ -1,0 +1,1 @@
+import './Hero.css';export default function Hero(){return <section className="hero" id="home"><div className="container"><h1>Welcome to My Portfolio</h1><h2>I am a Beginner Web Developer</h2><p>I am learning web development and making simple websites with React.</p><a href="#about"><button>About Me</button></a></div></section>}

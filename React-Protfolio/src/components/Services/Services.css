@@ -1,0 +1,1 @@
+.services{background:#f5f3f6}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}@media(max-width:600px){.cards{grid-template-columns:1fr}}

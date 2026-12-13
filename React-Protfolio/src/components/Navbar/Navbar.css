@@ -1,0 +1,1 @@
+.navbar{background:#292331;color:white;padding:18px 0}.nav{display:flex;justify-content:space-between;align-items:center}.nav h2{font-size:19px;margin:0}.nav a{color:white;text-decoration:none;margin-left:18px;font-size:13px}@media(max-width:600px){.nav{display:block;text-align:center}.nav div{margin-top:12px}.nav a{margin:0 7px}}
